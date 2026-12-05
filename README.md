@@ -11,7 +11,7 @@
 [Contact](#Contact)
 
 ## Link
-https://dalto135.github.io/password_generator/
+[https://parsec-voyager.github.io/password_generator/](https://parsec-voyager.github.io/password_generator/)
 
 ## Technologies
 HTML, CSS and Javascript
